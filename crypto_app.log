@@ -1,0 +1,91 @@
+груд. 03, 2026 1:32:40 ПП com.example.Task2.StreamCipher main
+INFO: Application started
+груд. 03, 2026 1:33:14 ПП com.example.Task2.StreamCipher main
+INFO: Starting encryption process for: resources/static/test.txt
+груд. 03, 2026 1:33:14 ПП com.example.Task2.StreamCipher main
+SEVERE: I/O error during file processing: resources\static\test.txt (The system cannot find the path specified)
+java.io.FileNotFoundException: resources\static\test.txt (The system cannot find the path specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:103)
+	at com.example.Task2.StreamCipher.encrypt(StreamCipher.java:122)
+	at com.example.Task2.StreamCipher.main(StreamCipher.java:52)
+
+груд. 03, 2026 1:33:14 ПП com.example.Task2.StreamCipher main
+INFO: Application finished
+груд. 03, 2026 1:33:43 ПП com.example.Task2.StreamCipher main
+INFO: Application started
+груд. 03, 2026 1:33:51 ПП com.example.Task2.StreamCipher main
+INFO: Starting encryption process for: C:\Users\melny\IdeaProjects\Java_Lab10\src\main\resources\static\test.txt
+груд. 03, 2026 1:33:51 ПП com.example.Task2.StreamCipher main
+INFO: File successfully encrypted into: src/main/resources/static/encrypted.txt
+груд. 03, 2026 1:33:51 ПП com.example.Task2.StreamCipher main
+INFO: Starting decryption process for: src/main/resources/static/encrypted.txt
+груд. 03, 2026 1:33:51 ПП com.example.Task2.StreamCipher main
+INFO: File successfully decrypted into: src/main/resources/static/decrypted.txt
+груд. 03, 2026 1:33:51 ПП com.example.Task2.StreamCipher main
+INFO: Application finished
+груд. 03, 2026 2:08:15 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:09:08 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:10:52 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:11:17 ПП com.example.Task3.StreamCipher main
+INFO: Starting encryption process for: C:\Users\melny\IdeaProjects\Java_Lab10\src\main\resources\static\test.txt
+груд. 03, 2026 2:11:17 ПП com.example.Task3.StreamCipher main
+INFO: File successfully encrypted into: src/main/resources/static/encrypted.txt
+груд. 03, 2026 2:11:17 ПП com.example.Task3.StreamCipher main
+INFO: Starting decryption process for: src/main/resources/static/encrypted.txt
+груд. 03, 2026 2:11:17 ПП com.example.Task3.StreamCipher main
+INFO: File successfully decrypted into: src/main/resources/static/decrypted.txt
+груд. 03, 2026 2:11:17 ПП com.example.Task3.StreamCipher main
+INFO: Application finished
+груд. 03, 2026 2:12:00 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:12:13 ПП com.example.Task3.StreamCipher main
+INFO: Starting encryption process for: d
+груд. 03, 2026 2:12:13 ПП com.example.Task3.StreamCipher main
+SEVERE: I/O error during file processing: d (The system cannot find the file specified)
+java.io.FileNotFoundException: d (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:103)
+	at com.example.Task3.StreamCipher.encrypt(StreamCipher.java:152)
+	at com.example.Task3.StreamCipher.main(StreamCipher.java:74)
+
+груд. 03, 2026 2:12:13 ПП com.example.Task3.StreamCipher main
+INFO: Application finished
+груд. 03, 2026 2:12:16 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:13:05 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:17:22 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:17:25 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:17:34 ПП com.example.Task3.StreamCipher main
+INFO: Starting encryption process for: d
+груд. 03, 2026 2:17:34 ПП com.example.Task3.StreamCipher main
+SEVERE: I/O error during file processing: d (The system cannot find the file specified)
+java.io.FileNotFoundException: d (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:103)
+	at com.example.Task3.StreamCipher.encrypt(StreamCipher.java:153)
+	at com.example.Task3.StreamCipher.main(StreamCipher.java:75)
+
+груд. 03, 2026 2:17:34 ПП com.example.Task3.StreamCipher main
+INFO: Application finished
+груд. 03, 2026 2:17:45 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:18:55 ПП com.example.Task3.StreamCipher main
+INFO: Application started
+груд. 03, 2026 2:19:16 ПП com.example.Task3.StreamCipher main
+INFO: Application started
